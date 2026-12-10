@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.2](https://github.com/HENNGE/terraform-check/compare/v1.9.1...v1.9.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** upgrade dependencies ([#59](https://github.com/HENNGE/terraform-check/issues/59)) ([5510236](https://github.com/HENNGE/terraform-check/commit/551023621b3832bd18804a5f38f5db52c6f7e4fc))
+
 ## [1.9.1](https://github.com/HENNGE/terraform-check/compare/v1.9.0...v1.9.1) (2026-11-26)
 
 
